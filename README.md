@@ -1,4 +1,4 @@
-# vtvariability
+# Dimensions of structure and variability in the human vocal tract
 
 Code for the paper: 
 
