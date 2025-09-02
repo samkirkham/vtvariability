@@ -8,7 +8,7 @@
 library(tidyverse)
 
 # read data + minor processing
-d <- read_csv("kvw_data.csv") |>
+d <- read_csv("data.csv") |>
   na.omit() |> # every other row is empty
   mutate(Sex = factor(Sex), Subject = factor(Subject))
 
